@@ -1,6 +1,6 @@
 # Do Not Press
 
-a shop for red buttons It works on phones and computers.
+A shop for red buttons. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
