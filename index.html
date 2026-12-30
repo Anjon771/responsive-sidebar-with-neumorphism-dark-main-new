@@ -1,150 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Not Press | We asked you nicely</title>
+<meta name="description" content="A shop page for one red button. You press it as you scroll, a duck falls, and then the whole room turns over.">
+<link rel="icon" href="img/btn.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Do Not Press</a>
+  <nav aria-label="Main"><a href="#make">No</a><a href="#menu">Things</a><a href="#about">Doctor Pfft</a><a href="#find">Help</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Do not</i></span> <span><i>press it</i></span></h1>
+  <div class="bt"><svg viewBox="-190 -300 420 430" role="img" aria-label="A finger over a big red button"><path d="M-150 60H150L166 120H-166Z" fill="#14213d"/><path d="M-130 24Q-130 0 0 0T130 24V56Q130 80 0 80T-130 56Z" fill="#c9d3e6"/><g class="cap"><path d="M-104-40V24Q-104 50 0 50T104 24V-40Z" fill="#b8102a"/><ellipse cy="-40" rx="104" ry="34" fill="#f0263c"/><path d="M-70-48Q-40-64 0-64" stroke="#ff8c98" stroke-width="10" fill="none" stroke-linecap="round"/></g><g class="fi"><g transform="translate(-24 -112) scale(.78)"><path d="M40-330H190V-170H40Z" fill="#ff9ecb"/><path d="M34-190H196V-160H34Z" fill="#fff"/><path d="M46-162H184V-70Q184-30 150-30T118-50L108-60L60-84Q46-90 46-110Z" fill="#f1c49c"/><path d="M50-120V-18Q50 2 32 2T14-18V-104Q14-130 40-140L70-150Z" fill="#f1c49c"/><path d="M118-52V-92M150-32V-84" stroke="#14213d" stroke-width="5" opacity=".3" stroke-linecap="round"/></g></g></svg></div>
+  <div class="tp" aria-hidden="true"></div>
+  <div class="say"><p>One red button. Nobody knows what it does. Somebody knows, but Doctor Pfft is on holiday.</p><a class="btn" href="#menu">Only look</a></div>
+</div></section>
 
-      <!--=============== REMIXICONS - Insert link for icons ===============-->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="pc"><rect width="600" height="600" rx="40"/></clipPath></defs><g clip-path="url(#pc)"><g id="rm"><rect x="-200" y="-200" width="1000" height="1000" fill="#7fdcf3"/><path d="M-200 500H800V800H-200Z" fill="#14213d"/><path d="M-200-200H800V0H-200Z" fill="#fff"/><path d="M70 90H210V220H70Z" fill="#fff"/><path d="M82 102H198V208H82Z" fill="#7a3ff0"/><circle cx="140" cy="150" r="26" fill="#f1c49c"/><path d="M104 208Q108 178 140 178T176 208Z" fill="#fff"/><path d="M116 142h16v12h-16zM146 142h16v12h-16zM132 146h14" stroke="#14213d" stroke-width="4" fill="none"/><path d="M116 130l-8-18 14 8 4-18 14 14 12-16 6 18 14-8-8 20z" fill="#ff7a1a"/><g transform="translate(506 268)"><path d="M-80-56H80V44H-80Z" fill="#ffd400"/><path d="M-80-56H80V44H-80Z" fill="none" stroke="#14213d" stroke-width="8"/><text y="-12" text-anchor="middle" font-size="36" fill="#14213d">DO NOT</text><text y="28" text-anchor="middle" font-size="36" fill="#14213d">PRESS</text></g><path d="M200 440H400V500H200Z" fill="#c9d3e6"/><g transform="translate(300 330) scale(.92)"><path d="M-150 60H150L166 120H-166Z" fill="#14213d"/><path d="M-130 24Q-130 0 0 0T130 24V56Q130 80 0 80T-130 56Z" fill="#c9d3e6"/><g class="cap" id="cp"><path d="M-104-40V24Q-104 50 0 50T104 24V-40Z" fill="#b8102a"/><ellipse cy="-40" rx="104" ry="34" fill="#f0263c"/><path d="M-70-48Q-40-64 0-64" stroke="#ff8c98" stroke-width="10" fill="none" stroke-linecap="round"/></g></g></g><g id="dk"></g><g id="fg"><g transform="scale(.9)"><path d="M40-330H190V-170H40Z" fill="#ff9ecb"/><path d="M34-190H196V-160H34Z" fill="#fff"/><path d="M46-162H184V-70Q184-30 150-30T118-50L108-60L60-84Q46-90 46-110Z" fill="#f1c49c"/><path d="M50-120V-18Q50 2 32 2T14-18V-104Q14-130 40-140L70-150Z" fill="#f1c49c"/><path d="M118-52V-92M150-32V-84" stroke="#14213d" stroke-width="5" opacity=".3" stroke-linecap="round"/></g></g></g></svg></div>
+  <div><h2>What did we say?</h2><ol id="steps">
+    <li><h3>There is a sign</h3><p>It is yellow. It is big. You have read it.</p></li>
+    <li><h3>You pressed it</h3><p>A duck. It could be worse. It is a nice duck.</p></li>
+    <li><h3>You pressed it again</h3><p>That is a lot of duck. Please take your finger away.</p></li>
+    <li><h3>One more time</h3><p>Now the button is on the ceiling. Are you happy?</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things we also have</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <title>Responsive sidebar with neumorphism dark - Bedimcode</title>
-   </head>
-   <body>
-      <!--=============== HEADER ===============-->
-      <header class="header">
-         <!-- Toggle menu -->
-         <button class="header__toggle" id="header-toggle">
-            <i class="ri-menu-line"></i>
-         </button>
-      </header>
-
-      <!--=============== SIDEBAR ===============-->
-      <aside class="sidebar" id="sidebar">
-         <!-- Close menu -->
-         <button class="sidebar__close" id="sidebar-close">
-            <i class="ri-close-large-line"></i>
-         </button>
-
-         <!-- Sidebar toggle -->
-         <button class="sidebar__toggle" id="sidebar-toggle">
-            <i class="ri-side-bar-line"></i>
-         </button>
-
-         <div class="sidebar__data">
-            <img src="assets/img/perfil.png" alt="image" class="sidebar__perfil">
-
-            <h3 class="sidebar__name">Giova Flherx</h3>
-            <p class="sidebar__status">Administrator</p>
-         </div>
-
-         <nav class="sidebar__menu">
-            <div class="sidebar__content">
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-home-2-line sidebar__icon"></i>
-                     <span class="sidebar__label">Home</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-user-line sidebar__icon"></i>
-                     <span class="sidebar__label">Users</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-box-3-line sidebar__icon"></i>
-                     <span class="sidebar__label">Templates</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-file-list-2-line sidebar__icon"></i>
-                     <span class="sidebar__label">Invoices</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-folder-5-line sidebar__icon"></i>
-                     <span class="sidebar__label">Projects</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-notification-3-line sidebar__icon"></i>
-                     <span class="sidebar__label">Notifications</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-bank-card-line sidebar__icon"></i>
-                     <span class="sidebar__label">Billing</span>
-                  </div>
-               </a>
-
-               <a href="#" class="sidebar__link">
-                  <div class="sidebar__box">
-                     <div class="sidebar__glow"></div>
-                  </div>
-   
-                  <div class="sidebar__group">
-                     <i class="ri-settings-line sidebar__icon"></i>
-                     <span class="sidebar__label">Settings</span>
-                  </div>
-               </a>
-            </div>
-
-            <a href="#" class="sidebar__link sidebar__link-large">
-               <div class="sidebar__box">
-                  <div class="sidebar__glow"></div>
-               </div>
-
-               <div class="sidebar__group">
-                  <i class="ri-logout-box-line sidebar__icon"></i>
-                  <span class="sidebar__label">Log Out</span>
-               </div>
-            </a>
-         </nav>
-      </aside>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Doctor Pfft made it</h2><p class="rise">Doctor Pfft built the button on a Tuesday and pressed it on the same Tuesday. Nobody has seen Doctor Pfft since, but we get postcards, and they are always upside down.</p><p class="rise">The last one said: lovely weather, many ducks.</p></div>
+  <div class="pic2 rise"><img src="img/glo.webp" alt="A thick purple glove" width="400" height="543" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/duk.webp" alt="A yellow rubber duck" width="510" height="388" loading="lazy"></div>
+  <div><h2 class="rise">I pressed it.</h2><p class="rise">We know. Stay where you are. Count the ducks. If there are more than nine, open a window and stand next to it.</p><p class="rise"><a class="btn" href="#menu">Get a duck</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(23vw,368px)"><span style="--i:0">I</span><span style="--i:1"> </span><span style="--i:2">s</span><span style="--i:3">a</span><span style="--i:4">i</span><span style="--i:5">d</span><span style="--i:6"> </span><span style="--i:7">n</span><span style="--i:8">o</span></p><div class="wrap foot"><p>You pressed this one too, did you not?</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
